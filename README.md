@@ -23,3 +23,4 @@ Source code for the ESP32 series on **The 60 Second Engineer**: one small IoT pr
 **Never commit or share your filled-in `secrets.h`.** The copies here only hold placeholders.
 
 The wiring, parts and the idea behind each project are in its video.
+# 500IOTProject
