@@ -24,3 +24,5 @@ Source code for the ESP32 series on **The 60 Second Engineer**: one small IoT pr
 
 The wiring, parts and the idea behind each project are in its video.
 # 500IOTProject
+
+- [Day 47 — Why did it reset?](day-047/why-reset) — reset reason + uptime black box
